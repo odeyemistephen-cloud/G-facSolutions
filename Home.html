@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+    
+        <meta charset="UTF-8">
+    
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        >
+    
+        <meta
+            name="description"
+            content="G-FAC Solutions - Professional Sound, Audio Visual, LED Display, Stage Lighting, Live Streaming and Event Production Solutions."
+        >
+    
+        <meta
+            name="author"
+            content="G-FAC Solutions"
+        >
+    
+        <title>G-FAC Solutions | Professional Event Technology Solutions</title>
+    
+    
+        <!-- FAVICON -->
+        <link
+            rel="icon"
+            type="image/jpeg"
+            href="Assets/logos/logo1.jpeg"
+        >
+    
+    
+        <!-- GOOGLE FONTS -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        >
+    
+    
+        <!-- FONT AWESOME -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        >
+    
+    
+        <!-- REMIX ICON -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css"
+            rel="stylesheet"
+        >
+    
+    
+        <!-- CSS -->
+        <link
+            rel="stylesheet"
+            href="css/style.css"
+        >
+    
+    
+        <link
+            rel="stylesheet"
+            href="css/responsive.css"
+        >
+    
+    
+        <style>
+            /* TESTIMONIAL SLIDER — scoped to Home testimonials only */
+            .home-testimonial-track { min-width: 0; position: relative; }
+            .home-testimonial-track .home-testimonial-card { display: none; }
+            .home-testimonial-track .home-testimonial-card.is-active { display: grid; animation: gfacTestimonialFade .55s ease both; }
+            .home-testimonial-dots { grid-column: 1 / -1; display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 18px; }
+            .home-testimonial-dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: 50%; background: rgba(255,255,255,.35); cursor: pointer; transition: transform .2s ease, background .2s ease; }
+            .home-testimonial-dot.is-active { background: #22b8c2; transform: scale(1.35); }
+            @keyframes gfacTestimonialFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+            @media (max-width: 600px) {
+                .home-testimonial-layout { grid-template-columns: 34px minmax(0,1fr) 34px; gap: 6px; }
+                .home-testimonial-track .home-testimonial-card { grid-template-columns: 34px minmax(0,1fr) !important; gap: 12px !important; padding: 20px 16px !important; }
+                .home-testimonial-track .home-testimonial-person { grid-column: 2; min-width: 0 !important; }
+                .home-testimonial-track .home-testimonial-card > p { grid-column: 2; }
+                .home-testimonial-track .home-testimonial-mark { grid-row: 1 / span 2; }
+            }
+            @media (prefers-reduced-motion: reduce) { .home-testimonial-track .home-testimonial-card.is-active { animation: none; } }
+        </style>
+    
+    </head>
+    
+    
+    <body>
+    
+    
+        <!-- TOP BAR -->
+    
+        <div class="top-bar">
+    
+            <div class="container top-bar-container">
+    
+    
+                <!-- Contact Information -->
+    
+                <div class="top-bar-contact">
+    
+                    <a href="tel:+2347080415668">
+    
+                        <i class="fa-solid fa-phone"></i>
+    
+                        <span>
+                            +234 7080294750 | 7080415668
+                        </span>
+    
+                    </a>
+    
+    
+                    <a href="mailto:info.hugeperez@gmail.com">
+    
+                        <i class="fa-solid fa-envelope"></i>
+    
+                        <span>
+                           info@gfacsolutions.com
+                        </span>
+    
+                    </a>
+    
+                </div>
+    
+    
+                <!-- Social Media -->
+    
+                <div class="top-bar-social">
+    
+                    <span class="follow-text">
+                        Follow Us:
+                    </span>
+    
+    
+                    <a
+                        href="#"
+                        aria-label="Facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+    
+    
+                    <a
+                        href="#"
+                        aria-label="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+    
+    
+                    <a
+                        href="#"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+    
+    
+                    <a
+                        href="#"
+                        aria-label="YouTube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+    
+    
+                    <a
+                        href="#"
+                        aria-label="WhatsApp"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+    
+    
+                    <a
+                        href="#"
+                        aria-label="X"
+                    >
+                        <i class="fa-solid fa-xmark"></i>
+                    </a>
+    
+                </div>
+    
+            </div>
+    
+        </div>
+    
+    
+    
+        <!-- NAVBAR -->
+    
+        <header
+            class="header"
+            id="header"
+        >
+    
+            <nav class="navbar container">
+    
+    
+                <!-- Logo -->
+    
+                <a
+                    href="Home.html"
+                    class="logo"
+                >
+    
+                    <img
+                        src="Assets/logos/logo1.jpeg"
+                        alt="G-FAC Solutions"
+                    >
+    
+                    <i class="ri-sound-module-line"></i>
+    
+                    <p>
+                        PROFESSIONAL AUDIO & VISUAL SOLUTIONS
+                    </p>
+    
+                </a>
+    
+    
+    
+                <!-- Navigation -->
+    
+                <ul
+                    class="nav-menu"
+                    id="navMenu"
+                >
+    
+    
+                    <li class="nav-item">
+    
+                        <a
+                            href="Home.html"
+                            class="nav-link active"
+                        >
+                            Home
+                        </a>
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item">
+    
+                        <a
+                            href="pages/About.html"
+                            class="nav-link"
+                        >
+                            About Us
+                        </a>
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item dropdown">
+    
+                        <a
+                            href="pages/services.html"
+                            class="nav-link"
+                        >
+    
+                            Services
+    
+                            <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+    
+                        </a>
+    
+    
+                        <ul class="dropdown-menu">
+    
+    
+                            <li>
+                                <a href="pages/services.html#sound">
+                                    Audiovisual Production
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Dolby">
+                                    Dolby Atmos & Surround Sound Production
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#ADR">
+                                    ADR & Audio Post-Production
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Equipment">
+                                    Equipment Rental
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Facilities">
+                                    Studio & Facility Rental
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Training">
+                                    Training & Capacity Development
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#production">
+                                    Live Audio Recording & Production
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Audiovisual">
+                                    Audiovisual Consultancy
+                                </a>
+                            </li>
+    
+    
+                        </ul>
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item">
+    
+                        <a
+                            href="pages/projects.html"
+                            class="nav-link"
+                        >
+                            Projects
+                        </a>
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item">
+    
+                        <a
+                            href="pages/gallery.html"
+                            class="nav-link"
+                        >
+                            Gallery
+                        </a>
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item">
+    
+                        <a
+                            href="pages/contact.html"
+                            class="nav-link contact-link"
+                        >
+                            Contact
+                        </a>
+    
+                    </li>
+    
+    
+                </ul>
+    
+    
+    
+                <!-- Mobile Menu Button -->
+    
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                >
+    
+                    <span></span>
+                    <span></span>
+                    <span></span>
+    
+                </button>
+    
+    
+            </nav>
+    
+        </header>
+    
+    
+    
+        <!-- HERO -->
+    
+        <main>
+    
+    
+            <section
+                class="hero"
+                id="hero"
+            >
+    
+    
+                <!-- Hero Slides -->
+    
+                <div class="hero-slides">
+    
+    
+                    <div
+                        class="hero-slide active"
+                        style="background-image: url('Assets/images/hero/slide1.jpg');"
+                    ></div>
+    
+    
+                    <div
+                        class="hero-slide"
+                        style="background-image: url('Assets/images/hero/slide2.jpg');"
+                    ></div>
+    
+    
+                    <div
+                        class="hero-slide"
+                        style="background-image: url('Assets/images/hero/slide3.png');"
+                    ></div>
+    
+    
+                    <div
+                        class="hero-slide"
+                        style="background-image: url('Assets/images/hero/slide4.jpg');"
+                    ></div>
+    
+    
+                    <div
+                        class="hero-slide"
+                        style="background-image: url('Assets/images/hero/slide5.jpg');"
+                    ></div>
+    
+    
+                </div>
+    
+                <!-- Hero Overlay -->
+    
+                <div class="hero-overlay"></div>
+    
+                <!-- Hero Content -->
+    
+                <div class="hero-content container">
+    
+                    <h1>
+                        Professional Audiovisual
+                        <span>& Media Production Solutions</span>
+                    </h1>
+    
+    
+                    <p class="hero-description">
+    
+                        We are committed to combining modern technology, professional expertise and creative innovation to deliver reliable production services while creating opportunities for knowledge transfer and skills development within the creative industry.
+    
+                    </p>
+    
+    
+                    <div class="hero-buttons">
+    
+    
+                        <a
+                            href="pages/services.html"
+                            class="btn btn-primary"
+                        >
+                            Explore Our Services
+                        </a>
+    
+    
+                        <a
+                            href="pages/contact.html"
+                            class="btn btn-outline"
+                        >
+                            Contact Us
+                        </a>
+    
+    
+                    </div>
+    
+                </div>
+    
+    
+    
+                <!-- Slider Dots -->
+    
+                <div
+                    class="hero-dots"
+                    id="heroDots"
+                >
+    
+    
+                    <button
+                        class="hero-dot active"
+                        data-slide="0"
+                        aria-label="Slide 1"
+                    ></button>
+    
+    
+                    <button
+                        class="hero-dot"
+                        data-slide="1"
+                        aria-label="Slide 2"
+                    ></button>
+    
+    
+                    <button
+                        class="hero-dot"
+                        data-slide="2"
+                        aria-label="Slide 3"
+                    ></button>
+    
+    
+                    <button
+                        class="hero-dot"
+                        data-slide="3"
+                        aria-label="Slide 4"
+                    ></button>
+    
+    
+                    <button
+                        class="hero-dot"
+                        data-slide="4"
+                        aria-label="Slide 5"
+                    ></button>
+    
+    
+                </div>
+    
+                <!-- Scroll Down -->
+    
+                <a
+                    href="./pages/About.html"
+                    class="scroll-down"
+                >
+    
+                    <span>
+                        Scroll Down
+                    </span>
+    
+                    <i class="fa-solid fa-arrow-down"></i>
+    
+                </a>
+    
+    
+            </section>
+    
+            <!-- ABOUT -->
+    
+            <section
+                class="about-section"
+                id="about"
+            >
+    
+                <div class="container about-container">
+    
+                    <!-- About Content -->
+    
+                    <div class="about-content">
+    
+                        <p class="section-label">
+                            &#x40 G-FAC SOLUTIONS
+                        </p>
+    
+    
+                        <h2>
+                            Our mission
+                        </h2>
+    
+    
+                        <p>
+    
+                            G-Fac Solutions is an audiovisual and media production company established to provide professional, technology-driven solutions to the creative and entertainment industry, creating solutions and exceptional results.
+    
+                        </p>
+    
+    
+                        <p>
+    
+                            As a subsidiary of Huge Perez Corporate Consult Ltd, G-FAC Solutions Media combines technical expertise, creative thinking, modern technology, and professional production resources to deliver high-quality services.
+    
+                        </p>
+    
+    
+    
+                        <!-- About Features -->
+    
+                        <div class="about-content">
+    
+    
+                            <h2>
+                                Our Vision
+                            </h2>
+    
+    
+                            <p>
+    
+                                To become a leading audiovisual and media production solutions provider in Nigeria, recognised for technical excellence, innovation, professional service delivery and our contribution to the growth of the creative industry.
+    
+                            </p>
+                            
+                            <!-- Discover More -->
+    
+                            <a
+                                href="pages/About.html"
+                                class="btn btn-dark"
+                            >
+                                Discover More
+                            </a>
+    
+    
+                        </div>
+    
+                    </div>
+    
+    
+    
+                    <!-- Four Matching Images -->
+    
+                    <div class="about-gallery">
+    
+    
+                        <div class="about-image about-image-one">
+    
+                            <img
+                                src="Assets/images/about/About001.jpg"
+                                alt="#"
+                            >
+    
+                        </div>
+    
+    
+                        <div class="about-image about-image-two">
+    
+                            <img
+                                src="Assets/images/about/About002.jpg"
+                                alt="#"
+                            >
+    
+                        </div>
+    
+    
+                        <div class="about-image about-image-three">
+    
+                            <img
+                                src="Assets/images/about/Display.png"
+                                alt="#"
+                            >
+    
+                        </div>
+    
+    
+                        <div class="about-image about-image-four">
+    
+                            <img
+                                src="Assets/images/about/light1.jpg"
+                                alt="#"
+                            >
+    
+                        </div>
+    
+    
+                    </div>
+    
+    
+                </div>
+    
+            </section>
+    
+    
+            <!-- SERVICES -->
+    
+            <section class="home-services-section" id="services">
+    
+                <div class="container">
+    
+                    <div class="home-section-heading">
+                        <p class="home-section-label">OUR SERVICES</p>
+                        <h2>We Provide End-to-End AV Solutions</h2>
+                        <span class="home-heading-line"></span>
+                    </div>
+    
+                    <div class="home-services-grid">
+    
+                        <a class="home-service-card" href="pages/services.html#sound">
+                            <div class="home-service-icon">
+                                <i class="fa-solid fa-volume-high"></i>
+                            </div>
+                            <h3>Professional Sound Systems</h3>
+                            <p>High quality sound reinforcement for any event size.</p>
+                        </a>
+    
+                        <a class="home-service-card" href="pages/services.html">
+                            <div class="home-service-icon">
+                                <i class="fa-solid fa-lightbulb"></i>
+                            </div>
+                            <h3>Stage Lighting</h3>
+                            <p>Dynamic lighting solutions that create the perfect atmosphere.</p>
+                        </a>
+    
+                        <a class="home-service-card" href="pages/services.html">
+                            <div class="home-service-icon">
+                                <i class="fa-solid fa-tv"></i>
+                            </div>
+                            <h3>LED Video Walls</h3>
+                            <p>Crystal clear LED displays for stunning visual experiences.</p>
+                        </a>
+    
+                        <a class="home-service-card" href="pages/services.html">
+                            <div class="home-service-icon">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+                            <h3>Live Streaming</h3>
+                            <p>Reach your audience anywhere in the world in real time.</p>
+                        </a>
+    
+                        <a class="home-service-card" href="pages/services.html#Audiovisual">
+                            <div class="home-service-icon">
+                                <i class="fa-solid fa-sliders"></i>
+                            </div>
+                            <h3>Audio Visual Installation</h3>
+                            <p>Professional AV setup and installation services.</p>
+                        </a>
+    
+                        <a class="home-service-card" href="pages/services.html#Equipment">
+                            <div class="home-service-icon">
+                                <i class="fa-solid fa-headphones"></i>
+                            </div>
+                            <h3>Live Performances</h3>
+                            <p>Vibrant entertainment, music, and unforgettable moments.</p>
+                        </a>
+    
+                        <a class="home-service-card" href="pages/services.html#production">
+                            <div class="home-service-icon">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+                            <h3>Event Production</h3>
+                            <p>Complete event management from concept to execution.</p>
+                        </a>
+    
+                    </div>
+    
+                    <div class="home-section-action">
+                        <a href="pages/services.html" class="btn btn-primary">
+                            View All Services
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+    
+                </div>
+    
+            </section>
+    
+    
+            <!-- PROJECTS -->
+    
+            <section class="home-projects-section" id="projects">
+    
+                <div class="container">
+    
+                    <div class="home-section-heading home-heading-row">
+    
+                        <div>
+                            <p class="home-section-label">OUR PROJECTS</p>
+                            <h2>Some Of Our Recent Projects</h2>
+                            <span class="home-heading-line"></span>
+                        </div>
+    
+                        <a href="pages/projects.html" class="home-view-link">
+                            View All Projects
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+    
+                    </div>
+    
+    
+                    <div class="home-projects-grid">
+    
+                        <a href="pages/projects.html" class="home-project-card">
+    
+                            <div class="home-project-image project-one">
+                                <img src="Assets/images/gallery/studio.jpeg" alt="Studio Section">
+                            </div>
+    
+                            <div class="home-project-info">
+                                <h3>Studio Section</h3>
+                                <p>Sound • production • creative excellence</p>
+                            </div>
+    
+                        </a>
+    
+    
+                        <a href="pages/projects.html" class="home-project-card">
+    
+                            <div class="home-project-image project-two">
+                                <img src="Assets/images/gallery/Lightning.jpeg" alt="Live Concert">
+                            </div>
+    
+                            <div class="home-project-info">
+                                <h3>Live Concert</h3>
+                                <p>Sound • Lighting • LED Wall</p>
+                            </div>
+    
+                        </a>
+    
+    
+                        <a href="pages/projects.html" class="home-project-card">
+    
+                            <div class="home-project-image project-three">
+                                <img src="Assets/images/gallery/music.jpeg" alt="Church Event">
+                            </div>
+    
+                            <div class="home-project-info">
+                                <h3>Church Event</h3>
+                                <p>Sound • Lighting • Live Stream</p>
+                            </div>
+    
+                        </a>
+    
+    
+                        <a href="pages/projects.html" class="home-project-card">
+    
+                            <div class="home-project-image project-four">
+                                <img src="Assets/images/gallery/souncheck.jpeg" alt="Corporate Conference">
+                            </div>
+    
+                            <div class="home-project-info">
+                                <h3>Corporate Conference</h3>
+                                <p>AV Installation • Live Stream</p>
+                            </div>
+    
+                        </a>
+    
+    
+                        <a href="pages/projects.html" class="home-project-card">
+    
+                            <div class="home-project-image project-five">
+                                <img src="Assets/images/gallery/array.jpeg" alt="Fashion Show">
+                            </div>
+    
+                            <div class="home-project-info">
+                                <h3>Fashion Show</h3>
+                                <p>Sound • Lighting • Production</p>
+                            </div>
+    
+                        </a>
+    
+                    </div>
+    
+                </div>
+    
+            </section>
+    
+    
+            <!-- CLIENTS -->
+    
+            <section class="home-clients-section" id="clients">
+    
+                <div class="container">
+    
+                    <div class="home-section-heading compact">
+                        <p class="home-section-label">OUR CLIENTS</p>
+                    </div>
+    
+                    <div class="home-client-logos">
+    
+                        <div class="home-client-logo">
+                            <strong>GTBank</strong>
+                        </div>
+    
+                        <div class="home-client-logo">
+                            <strong>access</strong>
+                        </div>
+    
+                        <div class="home-client-logo">
+                            <strong>DStv</strong>
+                        </div>
+    
+                        <div class="home-client-logo">
+                            <strong>Coca-Cola</strong>
+                        </div>
+    
+                        <div class="home-client-logo">
+                            <strong>TECNO</strong>
+                        </div>
+    
+                        <div class="home-client-logo">
+                            <strong>airtel</strong>
+                        </div>
+    
+                        <div class="home-client-logo">
+                            <span>And Many More</span>
+                        </div>
+    
+                    </div>
+    
+                </div>
+    
+            </section>
+    
+    
+            <!-- TESTIMONIALS -->
+    
+            <section class="home-testimonials-section">
+    
+                <div class="container">
+    
+                    <div class="home-section-heading home-heading-light">
+                        <p class="home-section-label">TESTIMONIALS</p>
+                        <h2>What Our Clients Say</h2>
+                    </div>
+    
+    
+                    <div class="home-testimonial-layout">
+    
+                        <button
+                            class="home-testimonial-arrow"
+                            type="button"
+                            aria-label="Previous testimonial"
+                        >
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+    
+    
+                        <div class="home-testimonial-track" aria-live="polite">
+    
+                            <article class="home-testimonial-card is-active">
+                                <div class="home-testimonial-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>G-FAC Solutions delivered an outstanding AV experience for our annual conference. Professional, reliable and a pleasure to work with.</p>
+                                <div class="home-testimonial-person"><div class="home-testimonial-avatar">BA</div><div><h3>Bolanke Adeyemi</h3><span>Event Planner</span></div></div>
+                            </article>
+    
+                            <article class="home-testimonial-card">
+                                <div class="home-testimonial-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>The G-FAC team handled our event professionally from setup to completion. The sound quality, presentation and overall coordination were excellent.</p>
+                                <div class="home-testimonial-person"><div class="home-testimonial-avatar">OC</div><div><h3>Olumide Client</h3><span>Operations Manager</span></div></div>
+                            </article>
+    
+                            <article class="home-testimonial-card">
+                                <div class="home-testimonial-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>Working with G-FAC Solutions made our event stress-free. Their team was responsive, technically skilled and delivered exactly what we needed.</p>
+                                <div class="home-testimonial-person"><div class="home-testimonial-avatar">EP</div><div><h3>Event Client</h3><span>Conference Planner</span></div></div>
+                            </article>
+    
+                            <article class="home-testimonial-card">
+                                <div class="home-testimonial-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>We were impressed with the quality of the sound and visual setup. The team understood our requirements and executed everything smoothly.</p>
+                                <div class="home-testimonial-person"><div class="home-testimonial-avatar">MC</div><div><h3>Media Coordinator</h3><span>Organization</span></div></div>
+                            </article>
+    
+                            <article class="home-testimonial-card">
+                                <div class="home-testimonial-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>G-FAC Solutions provided a reliable audiovisual solution for our event. Their attention to detail and professionalism really stood out.</p>
+                                <div class="home-testimonial-person"><div class="home-testimonial-avatar">PC</div><div><h3>Project Client</h3><span>Project Coordinator</span></div></div>
+                            </article>
+    
+                            <article class="home-testimonial-card">
+                                <div class="home-testimonial-mark"><i class="fa-solid fa-quote-left"></i></div>
+                                <p>From equipment setup to live production, the G-FAC team demonstrated great expertise. Everything worked seamlessly throughout the event.</p>
+                                <div class="home-testimonial-person"><div class="home-testimonial-avatar">EC</div><div><h3>Event Client</h3><span>Event Coordinator</span></div></div>
+                            </article>
+    
+                        </div>
+    
+                        <button
+                            class="home-testimonial-arrow"
+                            type="button"
+                            aria-label="Next testimonial"
+                        >
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+    
+                        <div class="home-testimonial-dots" role="tablist" aria-label="Testimonials">
+                            <button type="button" class="home-testimonial-dot is-active" aria-label="Show testimonial 1" aria-selected="true"></button>
+                            <button type="button" class="home-testimonial-dot" aria-label="Show testimonial 2" aria-selected="false"></button>
+                            <button type="button" class="home-testimonial-dot" aria-label="Show testimonial 3" aria-selected="false"></button>
+                            <button type="button" class="home-testimonial-dot" aria-label="Show testimonial 4" aria-selected="false"></button>
+                            <button type="button" class="home-testimonial-dot" aria-label="Show testimonial 5" aria-selected="false"></button>
+                            <button type="button" class="home-testimonial-dot" aria-label="Show testimonial 6" aria-selected="false"></button>
+                        </div>
+    
+                    </div>
+    
+                </div>
+    
+            </section>
+    
+    
+            <!-- CALL TO ACTION -->
+    
+            <section class="home-cta-section">
+    
+                <div class="container home-cta-container">
+    
+                    <div class="home-cta-icon">
+                        <i class="fa-regular fa-envelope"></i>
+                    </div>
+    
+                    <div class="home-cta-content">
+                        <h2>Ready to Elevate Your Next Event?</h2>
+                        <p>Let's discuss your project and develop the perfect solution.</p>
+                    </div>
+    
+                    <a href="pages/contact.html" class="home-cta-button">
+                        Contact Us Today
+                    </a>
+    
+                </div>
+    
+            </section>
+    
+    
+            <!-- FOOTER -->
+    
+            <footer class="home-footer">
+    
+                <div class="container home-footer-grid">
+    
+                    <div class="home-footer-brand">
+    
+                        <a href="Home.html" class="home-footer-logo">
+                            <img
+                                src="Assets/logos/logo1.jpeg"
+                                alt="G-FAC Solutions"
+                            >
+                        </a>
+    
+                        <p class="home-powered-text">Powered by</p>
+    
+                        <div class="home-powered-logo">
+                            HugePerez<br>
+                            <span>Corporate Consult Ltd.</span>
+                        </div>
+    
+                    </div>
+    
+    
+                    <div class="home-footer-column">
+    
+                        <h3>Quick Links</h3>
+    
+                        <a href="Home.html">Home</a>
+                        <a href="pages/About.html">About Us</a>
+                        <a href="pages/services.html">Services</a>
+                        <a href="pages/projects.html">Projects</a>
+                        <a href="pages/gallery.html">Gallery</a>
+                        <a href="pages/contact.html">Contact</a>
+    
+                    </div>
+    
+    
+                    <div class="home-footer-column">
+    
+                        <h3>Our Services</h3>
+    
+                        <a href="pages/services.html#sound">Sound Systems</a>
+                        <a href="pages/services.html">Stage Lighting</a>
+                        <a href="pages/services.html">LED Video Walls</a>
+                        <a href="pages/services.html">Live Streaming</a>
+                        <a href="pages/services.html#Audiovisual">AV Installation</a>
+                        <a href="pages/services.html#production">Event Production</a>
+    
+                    </div>
+    
+    
+                    <div class="home-footer-column home-footer-contact">
+    
+                        <h3>Contact Info</h3>
+    
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            23 Allen Avenue, Ikeja,<br>
+                            Lagos State, Nigeria
+                        </p>
+    
+                        <p>
+                            <i class="fa-solid fa-phone"></i>
+                            +234 7080294750
+                        </p>
+    
+                        <p>
+                            <i class="fa-solid fa-envelope"></i>
+                            info@gfacsolutions.com
+                        </p>
+    
+                        <p>
+                            <i class="fa-regular fa-clock"></i>
+                            Mon - Sat: 8:00am - 6:00pm
+                        </p>
+    
+                    </div>
+    
+    
+                    <div class="home-footer-column home-newsletter">
+    
+                        <h3>Newsletter</h3>
+    
+                        <p>
+                            Subscribe to get updates on our latest services and events.
+                        </p>
+    
+                        <form class="home-newsletter-form">
+    
+                            <input
+                                type="email"
+                                placeholder="Enter your email"
+                                aria-label="Email address"
+                                required
+                            >
+    
+                            <button type="submit">
+                                Subscribe
+                            </button>
+    
+                        </form>
+    
+                    </div>
+    
+                </div>
+    
+    
+                <div class="home-footer-bottom">
+    
+                    <div class="container home-footer-bottom-inner">
+    
+                        <p>
+                            © 2024 G-FAC Solutions. All Rights Reserved.
+                        </p>
+    
+                        <div>
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms &amp; Conditions</a>
+                        </div>
+    
+                    </div>
+    
+                </div>
+    
+            </footer>
+        </main>
+    
+        <!-- JAVASCRIPT -->
+    
+        <script src="js/components.js"></script>
+        <script src="js/main.js"></script>
+    
+    
+    </body>
+
+</html>
