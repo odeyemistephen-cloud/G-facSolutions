@@ -72,131 +72,211 @@
         
         
         <!-- HEADER / NAVIGATION -->
-        
-        <header
+            <header
             class="header"
-            id="site-header"
+            id="header"
         >
-        
-            <div class="container">
-        
-                <nav
-                    class="navbar"
-                    aria-label="Main Navigation"
+    
+            <nav class="navbar container">
+    
+    
+                <!-- Logo -->
+    
+                <a
+                    href="Home.html"
+                    class="logo"
                 >
-        
-        
-                    <!-- LOGO -->
-        
-                    <a
-                        href="../Home.html"
-                        class="logo"
-                        aria-label="GFAC Solutions Home"
+    
+                    <img
+                        src="Assets/logos/logo1.jpeg"
+                        alt="G-FAC Solutions"
                     >
-        
-                        <img
-                            src="../Assets/logos/logo1.jpeg"
-                            alt="G-FAC Solutions"
-                        >
-        
-                        <i class="ri-sound-module-line"></i>
-        
-                        <p>
-                            PROFESSIONAL AUDIO &amp; VISUAL SOLUTIONS
-                        </p>
-        
-                    </a>
-        
-                    <!-- MOBILE MENU -->
-        
-                    <button
-                        class="menu-toggle"
-                        type="button"
-                        aria-label="Toggle navigation menu"
-                        aria-expanded="false"
-                        aria-controls="main-navigation"
-                    >
-        
-                        <span></span>
-                        <span></span>
-                        <span></span>
-        
-                    </button>
-        
-                    <!-- NAVIGATION -->
-        
-                    <div
-                        class="nav-menu"
-                        id="main-navigation"
-                    >
-        
+    
+                    <i class="ri-sound-module-line"></i>
+    
+                    <p>
+                        PROFESSIONAL AUDIO & VISUAL SOLUTIONS
+                    </p>
+    
+                </a>
+    
+    
+    
+                <!-- Navigation -->
+    
+                <ul
+                    class="nav-menu"
+                    id="navMenu"
+                >
+    
+    
+                    <li class="nav-item">
+    
                         <a
-                            href="../Home.html"
-                            class="nav-link"
+                            href="Home.html"
+                            class="nav-link active"
                         >
-        
-                            <i class="ri-home-5-line"></i>
-        
                             Home
-        
                         </a>
-        
-        
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item">
+    
                         <a
-                            href="./About.html"
+                            href="pages/About.html"
                             class="nav-link"
                         >
-        
                             About Us
-        
                         </a>
-        
-        
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item dropdown">
+    
                         <a
-                            href="./services.html"
+                            href="pages/services.html"
                             class="nav-link"
                         >
-        
+    
                             Services
-        
+    
+                            <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+    
                         </a>
-        
-        
+    
+    
+                        <ul class="dropdown-menu">
+    
+    
+                            <li>
+                                <a href="pages/services.html#sound">
+                                    Audiovisual Production
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Dolby">
+                                    Dolby Atmos & Surround Sound Production
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#ADR">
+                                    ADR & Audio Post-Production
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Equipment">
+                                    Equipment Rental
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Facilities">
+                                    Studio & Facility Rental
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Training">
+                                    Training & Capacity Development
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#production">
+                                    Live Audio Recording & Production
+                                </a>
+                            </li>
+    
+    
+                            <li>
+                                <a href="pages/services.html#Audiovisual">
+                                    Audiovisual Consultancy
+                                </a>
+                            </li>
+    
+    
+                        </ul>
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item">
+    
                         <a
-                            href="./projects.html"
+                            href="pages/projects.html"
                             class="nav-link"
                         >
-        
                             Projects
-        
                         </a>
-        
-        
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item">
+    
                         <a
-                            href="./gallery.html"
+                            href="pages/gallery.html"
                             class="nav-link"
                         >
-        
                             Gallery
-        
                         </a>
-        
-        
+    
+                    </li>
+    
+    
+    
+                    <li class="nav-item">
+    
                         <a
-                            href="./contact.html"
-                            class="nav-link"
+                            href="pages/contact.html"
+                            class="nav-link contact-link"
                         >
-        
                             Contact
-        
                         </a>
-                    </div>
-        
-                </nav>
-        
-            </div>
-        
+    
+                    </li>
+    
+    
+                </ul>
+    
+    
+    
+                <!-- Mobile Menu Button -->
+    
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                >
+    
+                    <span></span>
+                    <span></span>
+                    <span></span>
+    
+                </button>
+    
+    
+            </nav>
+    
         </header>
+        
     
         <!-- MAIN CONTENT -->
     
